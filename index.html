@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popote · Confidentialité / Privacy</title>
+<style>
+body { font: 17px/1.5 -apple-system, system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+hr { margin: 3rem 0; border: 0; border-top: 1px solid #ccc; }
+@media (prefers-color-scheme: dark) { body { background: #111; color: #ddd; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+
+<p><a href="#en">English below</a></p>
+
+<h1>Popote, politique de confidentialité</h1>
+<p>Mise à jour le 5 décembre 2026.</p>
+
+<p>Popote est une liste de courses partagée avec des idées de repas, développée par Jonathan Macheret. L'app n'a ni compte, ni publicité, ni statistiques d'usage, ni suivi.</p>
+
+<h2>Votre liste</h2>
+<p>La liste, les articles déjà achetés et les repas prévus sont enregistrés sur votre iPhone et dans votre propre iCloud, dans la base privée CloudKit de votre compte Apple. Un repas créé en collant une recette garde le texte collé. Le développeur n'a pas accès à ces données.</p>
+<p>Si vous partagez la liste, toute personne qui reçoit le lien de partage peut voir et modifier toute la liste, y compris les articles achetés, les repas prévus et le texte des recettes collées. Les participants lisent ces données dans l'iCloud de la personne qui a créé la liste. Le partage dure jusqu'à ce que vous l'arrêtiez.</p>
+
+<h2>Recherche d'articles</h2>
+<p>Quand vous tapez dans le champ d'ajout, le texte est envoyé à coop.ch pour trouver les articles. Les autres recherches restent sur l'iPhone. Les photos des articles sont téléchargées depuis coop.ch, ce qui indique à Coop quelle photo est demandée et votre adresse IP. Coop traite ces données selon sa propre <a href="https://www.coop.ch/fr/entreprise/protection-des-donnees.html">déclaration de protection des données</a>.</p>
+
+<h2>Idées de la semaine</h2>
+<p>L'app télécharge les repas de la semaine depuis un fichier que le développeur publie sur GitHub. Elle n'envoie aucune donnée vous concernant. GitHub reçoit votre adresse IP. Les photos des recettes sont téléchargées depuis fooby.ch dès que les idées s'affichent, ce qui indique à Fooby quelle photo est demandée et votre adresse IP. Le lien d'une recette ouvre fooby.ch.</p>
+
+<h2>Choix des articles d'une recette</h2>
+<p>Quand vous collez une recette ou ouvrez les articles d'une idée de la semaine, l'app demande à un ordinateur du développeur de choisir les articles. Cet ordinateur n'est joignable que depuis le réseau privé du développeur. Ailleurs, la demande échoue, personne ne la reçoit, et l'app choisit seule sur l'iPhone.</p>
+<p>L'app lit le presse-papiers seulement quand vous touchez « Coller une recette ». Elle analyse le texte sur l'iPhone. La demande contient les lignes d'ingrédients, ainsi que les noms et numéros des articles Coop proposés pour chacune, dont des articles que vous avez déjà achetés. Sur l'ordinateur, codex, un service d'OpenAI, choisit les articles. L'ordinateur transmet toute la demande à OpenAI, qui la traite selon ses propres conditions.</p>
+<p>L'ordinateur garde un journal de chaque demande : la date, le résultat, le nombre d'ingrédients et la durée. Si codex échoue, le journal peut aussi contenir un extrait de la demande. Le journal reste sur l'ordinateur jusqu'à ce que le développeur l'efface.</p>
+
+<h2>TestFlight</h2>
+<p>Si vous installez Popote par TestFlight, Apple transmet automatiquement au développeur les rapports de plantage et des informations d'usage, comme les installations et les sessions. Ces données peuvent inclure votre nom et votre adresse e-mail. Apple lui transmet aussi les commentaires que vous choisissez d'envoyer. Ces échanges suivent la <a href="https://www.apple.com/legal/privacy/data/fr/test-flight/">notice de confidentialité de TestFlight</a>.</p>
+
+<h2>Contact et suppression</h2>
+<p>Pour une question ou une demande privée, utilisez « Envoyer un commentaire » dans l'app TestFlight. Apple la recueille et la transmet au développeur, sans la publier. Les questions publiques peuvent aussi aller sur <a href="https://github.com/Jonathanm10/popote-privacy/issues">GitHub</a>.</p>
+<p>Pour effacer la liste et les repas, supprimez l'app, puis les données de Popote dans Réglages, votre nom, iCloud. Cela efface une liste que vous avez créée. Une liste partagée avec vous reste dans l'iCloud de la personne qui l'a créée : quittez le partage et demandez-lui de l'effacer. Cela n'efface pas le journal de l'ordinateur du développeur, ni les données gardées par Coop, Fooby, GitHub, OpenAI ou Apple. Pour le journal, écrivez au développeur.</p>
+
+<hr>
+
+<section lang="en">
+<h1 id="en">Popote privacy policy</h1>
+<p>Updated 5 December 2026.</p>
+
+<p>Popote is a shared grocery list with meal ideas, made by Jonathan Macheret. The app has no account, no ads, no usage analytics and no tracking.</p>
+
+<h2>Your list</h2>
+<p>The list, the products you already bought and your planned meals are stored on your iPhone and in your own iCloud, in your Apple account's private CloudKit database. A meal made from a pasted recipe keeps the pasted text. The developer cannot read this data.</p>
+<p>If you share the list, anyone who gets the share link can see and edit the whole list, including bought products, planned meals and the text of pasted recipes. Participants read this data in the iCloud of the person who created the list. Sharing lasts until you stop it.</p>
+
+<h2>Product search</h2>
+<p>When you type in the add field, the text goes to coop.ch to find products. Other searches stay on the iPhone. Product photos download from coop.ch, which tells Coop which photo was requested and your IP address. Coop handles this data under its own <a href="https://www.coop.ch/fr/entreprise/protection-des-donnees.html">privacy statement</a>, in French.</p>
+
+<h2>Weekly ideas</h2>
+<p>The app downloads the week's meals from a file the developer publishes on GitHub. It sends no data about you. GitHub receives your IP address. Recipe photos download from fooby.ch as soon as the ideas show, which tells Fooby which photo was requested and your IP address. A recipe's link opens fooby.ch.</p>
+
+<h2>Picking products for a recipe</h2>
+<p>When you paste a recipe or open the products of a weekly idea, the app asks one of the developer's computers to pick the products. That computer only answers on the developer's private network. Anywhere else the request fails, nobody receives it, and the app picks on the iPhone alone.</p>
+<p>The app reads the clipboard only when you tap "Coller une recette". It reads the text on the iPhone. The request holds the ingredient lines, plus the names and numbers of the Coop products suggested for each, which can include products you already bought. On the computer, codex, an OpenAI service, picks the products. The computer sends the whole request to OpenAI, which handles it under its own terms.</p>
+<p>The computer logs each request: the date, the result, the number of ingredients and the time taken. If codex fails, the log may also hold part of the request. The log stays on the computer until the developer deletes it.</p>
+
+<h2>TestFlight</h2>
+<p>If you install Popote through TestFlight, Apple automatically sends the developer crash reports and usage information, such as installs and sessions. This data may include your name and email address. Apple also sends any feedback you choose to send. These exchanges follow the <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight privacy notice</a>.</p>
+
+<h2>Contact and deletion</h2>
+<p>For a question or a private request, use "Send Beta Feedback" in the TestFlight app. Apple collects it and passes it to the developer without publishing it. Public questions can also go to <a href="https://github.com/Jonathanm10/popote-privacy/issues">GitHub</a>.</p>
+<p>To erase the list and meals, delete the app, then delete Popote's data in Settings, your name, iCloud. This erases a list you created. A list shared with you stays in the iCloud of the person who created it: leave the share and ask them to erase it. This does not erase the log on the developer's computer, or data kept by Coop, Fooby, GitHub, OpenAI or Apple. For the log, write to the developer.</p>
+</section>
+
+</body>
+</html>
